@@ -159,6 +159,7 @@ h1 {
 
 #search:focus,
 .chip:focus-visible,
+.sort-chip:focus-visible,
 .suggestion-form button:focus-visible,
 .suggestion-form textarea:focus-visible,
 .suggestion-form input:focus-visible {
@@ -187,6 +188,20 @@ h1 {
   background: var(--ink);
   color: #f7efe3;
   border-color: var(--ink);
+}
+
+.chip-must.is-active,
+.chip-must[aria-pressed="true"] {
+  background: var(--oxblood);
+  color: #fff8f4;
+  border-color: var(--oxblood);
+}
+
+.sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
 }
 
 .result-count,
@@ -260,6 +275,35 @@ h1 {
   line-height: 1.25;
 }
 
+.must-watch-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.55rem;
+  padding: 0.16rem 0.55rem 0.16rem 0.28rem;
+  background: linear-gradient(180deg, #a34436, var(--oxblood));
+  color: #fff8f4;
+  border-radius: 3px 10px 10px 3px;
+  box-shadow: 0 1px 0 rgba(255, 248, 244, 0.25) inset, 0 4px 10px rgba(140, 59, 47, 0.22);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.must-watch-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  background: #f4ecdf;
+  color: var(--oxblood);
+  clip-path: polygon(0 0, 100% 0, 78% 50%, 100% 100%, 0 100%);
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
 .meta,
 .note {
   margin: 0.35rem 0 0;
@@ -297,6 +341,48 @@ h1 {
 .badge-edition {
   background: rgba(140, 59, 47, 0.12);
   color: var(--oxblood);
+}
+
+.badge-rt,
+.badge-audience {
+  text-decoration: none;
+}
+
+.badge-rt {
+  background: rgba(176, 137, 72, 0.18);
+  color: #6d4e1d;
+}
+
+.badge-audience {
+  background: rgba(59, 50, 40, 0.08);
+  color: var(--ink-soft);
+}
+
+.badge-rt.is-missing,
+.badge-audience.is-missing {
+  background: rgba(28, 23, 18, 0.06);
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.title-card a.badge-rt {
+  color: #6d4e1d;
+}
+
+.title-card a.badge-audience {
+  color: var(--ink-soft);
+}
+
+.title-card a.badge-rt.is-missing,
+.title-card a.badge-audience.is-missing {
+  color: var(--ink-soft);
+}
+
+.title-card a.badge-rt:hover,
+.title-card a.badge-rt:focus-visible,
+.title-card a.badge-audience:hover,
+.title-card a.badge-audience:focus-visible {
+  text-decoration: underline;
 }
 
 .imdb-link {

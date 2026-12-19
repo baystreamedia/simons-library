@@ -33,14 +33,30 @@
       "year": 1993,
       "kind": "movie",
       "imdbId": "tt0108399",
-      "services": [{ "name": "Prime Video" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/true_romance",
+      "tomatometer": 93,
+      "audienceScore": 93,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Mr. Smith Goes to Washington",
       "year": 1939,
       "kind": "movie",
       "imdbId": "tt0031679",
-      "services": [{ "name": "Prime Video" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/mr_smith_goes_to_washington",
+      "tomatometer": 97,
+      "audienceScore": 94,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "The Castle",
@@ -48,98 +64,199 @@
       "kind": "movie",
       "imdbId": "tt0118826",
       "note": "Australian",
-      "services": [{ "name": "Prime Video" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_castle",
+      "tomatometer": 89,
+      "audienceScore": 92,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Caddyshack",
       "year": 1980,
       "kind": "movie",
       "imdbId": "tt0080487",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/caddyshack",
+      "tomatometer": 72,
+      "audienceScore": 87,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Thirteen Days",
       "year": 2000,
       "kind": "movie",
       "imdbId": "tt0146309",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/thirteen_days",
+      "tomatometer": 83,
+      "audienceScore": 80,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Austin Powers: International Man of Mystery",
       "year": 1997,
       "kind": "movie",
       "imdbId": "tt0118655",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/austin_powers_international_man_of_mystery",
+      "tomatometer": 71,
+      "audienceScore": 77,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Austin Powers: The Spy Who Shagged Me",
       "year": 1999,
       "kind": "movie",
       "imdbId": "tt0145660",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/austin_powers_the_spy_who_shagged_me",
+      "tomatometer": 53,
+      "audienceScore": 71,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Executive Decision",
       "year": 1996,
       "kind": "movie",
       "imdbId": "tt0116253",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/executive_decision",
+      "tomatometer": 63,
+      "audienceScore": 53,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "The Count of Monte Cristo",
       "year": 2002,
       "kind": "movie",
       "imdbId": "tt0245844",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1110288-count_of_monte_cristo",
+      "tomatometer": 74,
+      "audienceScore": 88,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Moneyball",
       "year": 2011,
       "kind": "movie",
       "imdbId": "tt1210166",
-      "services": [{ "name": "Prime Video" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/moneyball",
+      "tomatometer": 94,
+      "audienceScore": 86,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Get Him to the Greek",
       "year": 2010,
       "kind": "movie",
       "imdbId": "tt1226229",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1212410-get_him_to_the_greek",
+      "tomatometer": 72,
+      "audienceScore": 62,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "South Park: Joining the Panderverse",
       "year": 2023,
       "kind": "movie",
       "imdbId": "tt29474455",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/south_park_joining_the_panderverse",
+      "tomatometer": null,
+      "audienceScore": 96,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Broken Arrow",
       "year": 1996,
       "kind": "movie",
       "imdbId": "tt0115759",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1069241-broken_arrow",
+      "tomatometer": 55,
+      "audienceScore": 44,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "No Country for Old Men",
       "year": 2007,
       "kind": "movie",
       "imdbId": "tt0477348",
-      "services": [{ "name": "Prime Video" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/no_country_for_old_men",
+      "tomatometer": 93,
+      "audienceScore": 86,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "The Squeeze",
       "year": 1987,
       "kind": "movie",
       "imdbId": "tt0094021",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1019743-squeeze",
+      "tomatometer": 14,
+      "audienceScore": 27,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Barbie",
       "year": 2023,
       "kind": "movie",
       "imdbId": "tt1517268",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/barbie",
+      "tomatometer": 88,
+      "audienceScore": 83,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Die Hard 2",
@@ -147,105 +264,211 @@
       "kind": "movie",
       "imdbId": "tt0099423",
       "edition": "4K",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/die_hard_2_1990",
+      "tomatometer": 68,
+      "audienceScore": 70,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Renegades",
       "year": 1989,
       "kind": "movie",
       "imdbId": "tt0098188",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1017405-renegades",
+      "tomatometer": 33,
+      "audienceScore": 29,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Bad Santa 2",
       "year": 2016,
       "kind": "movie",
       "imdbId": "tt1798603",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/bad_santa_2",
+      "tomatometer": 23,
+      "audienceScore": 34,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Three Kings",
       "year": 1999,
       "kind": "movie",
       "imdbId": "tt0120188",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/three_kings",
+      "tomatometer": 94,
+      "audienceScore": 77,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Snowpiercer",
       "year": 2013,
       "kind": "movie",
       "imdbId": "tt1706620",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/snowpiercer",
+      "tomatometer": 94,
+      "audienceScore": 72,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Step Brothers",
       "year": 2008,
       "kind": "movie",
       "imdbId": "tt0838283",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/step_brothers",
+      "tomatometer": 54,
+      "audienceScore": 69,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "Fear and Loathing in Las Vegas",
       "year": 1998,
       "kind": "movie",
       "imdbId": "tt0120669",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/fear_and_loathing_in_las_vegas",
+      "tomatometer": 51,
+      "audienceScore": 89,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Blow",
       "year": 2001,
       "kind": "movie",
       "imdbId": "tt0221027",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/blow",
+      "tomatometer": 55,
+      "audienceScore": 87,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Martian",
       "year": 2015,
       "kind": "movie",
       "imdbId": "tt3659388",
-      "services": [{ "name": "Fandango at Home" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_martian",
+      "tomatometer": 91,
+      "audienceScore": 91,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Devil's Double",
       "year": 2011,
       "kind": "movie",
       "imdbId": "tt1270262",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/the_devils_double",
+      "tomatometer": 54,
+      "audienceScore": 64,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "King of the Ants",
       "year": 2003,
       "kind": "movie",
       "imdbId": "tt0328031",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/king_of_the_ants_2003_2",
+      "tomatometer": null,
+      "audienceScore": 57,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "A Good Day to Die Hard",
       "year": 2013,
       "kind": "movie",
       "imdbId": "tt1606378",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/a_good_day_to_die_hard",
+      "tomatometer": 15,
+      "audienceScore": 40,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Under Siege",
       "year": 1992,
       "kind": "movie",
       "imdbId": "tt0105690",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/under_siege",
+      "tomatometer": 83,
+      "audienceScore": 62,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Behind Enemy Lines",
       "year": 2001,
       "kind": "movie",
       "imdbId": "tt0159273",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1111645-behind_enemy_lines",
+      "tomatometer": 35,
+      "audienceScore": 62,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Big Trouble in Little China",
       "year": 1986,
       "kind": "movie",
       "imdbId": "tt0090728",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/big_trouble_in_little_china",
+      "tomatometer": 65,
+      "audienceScore": 82,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Lethal Weapon",
@@ -253,65 +476,129 @@
       "kind": "movie",
       "imdbId": "tt0093409",
       "edition": "Director's Cut",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/lethal_weapon",
+      "tomatometer": 81,
+      "audienceScore": 86,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Never Been Kissed",
       "year": 1999,
       "kind": "movie",
       "imdbId": "tt0151738",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/never_been_kissed",
+      "tomatometer": 55,
+      "audienceScore": 69,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Perfect Storm",
       "year": 2000,
       "kind": "movie",
       "imdbId": "tt0177971",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/perfect_storm",
+      "tomatometer": 47,
+      "audienceScore": 64,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Producers",
       "year": 2005,
       "kind": "movie",
       "imdbId": "tt0395251",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/producers_the_movie_musical",
+      "tomatometer": 51,
+      "audienceScore": 63,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Psycho",
       "year": 1998,
       "kind": "movie",
       "imdbId": "tt0155975",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1084964-psycho",
+      "tomatometer": 39,
+      "audienceScore": 28,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Siege",
       "year": 1998,
       "kind": "movie",
       "imdbId": "tt0133952",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/1085113-siege",
+      "tomatometer": 42,
+      "audienceScore": 53,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Valentine's Day",
       "year": 2010,
       "kind": "movie",
       "imdbId": "tt0817230",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/valentines_day_2010",
+      "tomatometer": 17,
+      "audienceScore": 47,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Wrong Turn 2: Dead End",
       "year": 2007,
       "kind": "movie",
       "imdbId": "tt0804555",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/m/wrong_turn_2",
+      "tomatometer": 67,
+      "audienceScore": 48,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Person of Interest",
       "year": 2011,
       "kind": "tv",
       "imdbId": "tt1839578",
+      "rtUrl": "https://www.rottentomatoes.com/tv/person_of_interest",
+      "tomatometer": 92,
+      "audienceScore": 81,
       "services": [
-        { "name": "Prime Video", "seasons": "Seasons 4 & 5" },
-        { "name": "Fandango at Home" }
+        {
+          "name": "Prime Video",
+          "seasons": "Seasons 4 & 5"
+        },
+        {
+          "name": "Fandango at Home"
+        }
       ]
     },
     {
@@ -319,28 +606,61 @@
       "year": 2002,
       "kind": "tv",
       "imdbId": "tt0306414",
-      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the-wire/s01",
+      "tomatometer": 86,
+      "audienceScore": 96,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "Saturday Night Live",
       "year": 1975,
       "kind": "tv",
       "imdbId": "tt0072562",
-      "services": [{ "name": "Prime Video", "seasons": "Season 46" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/saturday_night_live/s46",
+      "tomatometer": 70,
+      "audienceScore": 36,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 46"
+        }
+      ]
     },
     {
       "title": "MacGyver",
       "year": 1985,
       "kind": "tv",
       "imdbId": "tt0088559",
-      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/macgyver/s01",
+      "tomatometer": null,
+      "audienceScore": 69,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "The Royals",
       "year": 2015,
       "kind": "tv",
       "imdbId": "tt3597912",
-      "services": [{ "name": "Prime Video", "seasons": "Season 2" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_royals/s02",
+      "tomatometer": null,
+      "audienceScore": 81,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 2"
+        }
+      ]
     },
     {
       "title": "MARS",
@@ -348,16 +668,31 @@
       "kind": "tv",
       "imdbId": "tt4939064",
       "note": "National Geographic",
-      "services": [{ "name": "Prime Video" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/mars",
+      "tomatometer": null,
+      "audienceScore": 57,
+      "services": [
+        {
+          "name": "Prime Video"
+        }
+      ]
     },
     {
       "title": "The Last Ship",
       "year": 2014,
       "kind": "tv",
       "imdbId": "tt2402207",
+      "rtUrl": "https://www.rottentomatoes.com/tv/the-last-ship/s02",
+      "tomatometer": 86,
+      "audienceScore": 85,
       "services": [
-        { "name": "Prime Video", "seasons": "Season 2" },
-        { "name": "Fandango at Home" }
+        {
+          "name": "Prime Video",
+          "seasons": "Season 2"
+        },
+        {
+          "name": "Fandango at Home"
+        }
       ]
     },
     {
@@ -365,84 +700,179 @@
       "year": 2013,
       "kind": "tv",
       "imdbId": "tt1553656",
-      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/under-the-dome/s01",
+      "tomatometer": 82,
+      "audienceScore": 65,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "Hostages",
       "year": 2013,
       "kind": "tv",
       "imdbId": "tt2647258",
-      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/hostages/s01",
+      "tomatometer": 56,
+      "audienceScore": 65,
+      "services": [
+        {
+          "name": "Prime Video",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "Breaking Bad",
       "year": 2008,
       "kind": "tv",
       "imdbId": "tt0903747",
-      "services": [{ "name": "Fandango at Home" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/tv/breaking_bad",
+      "tomatometer": 96,
+      "audienceScore": 97,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Shield",
       "year": 2002,
       "kind": "tv",
       "imdbId": "tt0286486",
-      "services": [{ "name": "Fandango at Home" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_shield",
+      "tomatometer": 90,
+      "audienceScore": 96,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "White Collar",
       "year": 2009,
       "kind": "tv",
       "imdbId": "tt1358522",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/white_collar",
+      "tomatometer": 96,
+      "audienceScore": 93,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "The Following",
       "year": 2013,
       "kind": "tv",
       "imdbId": "tt2071645",
-      "services": [{ "name": "Fandango at Home" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_following",
+      "tomatometer": 58,
+      "audienceScore": 65,
+      "services": [
+        {
+          "name": "Fandango at Home"
+        }
+      ]
     },
     {
       "title": "Better Call Saul",
       "year": 2015,
       "kind": "tv",
       "imdbId": "tt3032476",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 1" }]
+      "mustWatch": true,
+      "rtUrl": "https://www.rottentomatoes.com/tv/better_call_saul/s01",
+      "tomatometer": 97,
+      "audienceScore": 95,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "Weeds",
       "year": 2005,
       "kind": "tv",
       "imdbId": "tt0439100",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 8" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/weeds/s08",
+      "tomatometer": 40,
+      "audienceScore": 61,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 8"
+        }
+      ]
     },
     {
       "title": "The 100",
       "year": 2014,
       "kind": "tv",
       "imdbId": "tt2661044",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 3" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_100/s03",
+      "tomatometer": 83,
+      "audienceScore": 60,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 3"
+        }
+      ]
     },
     {
       "title": "The Simpsons",
       "year": 1989,
       "kind": "tv",
       "imdbId": "tt0096697",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 26" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_simpsons/s26",
+      "tomatometer": 75,
+      "audienceScore": 75,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 26"
+        }
+      ]
     },
     {
       "title": "Power",
       "year": 2014,
       "kind": "tv",
       "imdbId": "tt3281796",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 1" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/power/s01",
+      "tomatometer": 44,
+      "audienceScore": 81,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 1"
+        }
+      ]
     },
     {
       "title": "Law & Order: SVU",
       "year": 1999,
       "kind": "tv",
       "imdbId": "tt0203259",
-      "services": [{ "name": "Fandango at Home", "seasons": "Season 14" }]
+      "rtUrl": "https://www.rottentomatoes.com/tv/law_and_order_special_victims_unit/s14",
+      "tomatometer": 60,
+      "audienceScore": 87,
+      "services": [
+        {
+          "name": "Fandango at Home",
+          "seasons": "Season 14"
+        }
+      ]
     }
   ]
 }

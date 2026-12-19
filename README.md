@@ -17,6 +17,8 @@ Then visit `http://localhost:8080`.
 Edit `library.json`:
 
 - `titles` — add a movie or TV show with year, IMDb id, and service badges
+- `rtUrl`, `tomatometer`, `audienceScore` — Rotten Tomatoes page and scores; use `null` when a score is unavailable
+- `mustWatch` — set to `true` to show the Must-Watch flag
 - `interests` — add or change the interests shown above the suggestions box
 - `profilePhoto` — path to the header photo; the photo stays hidden until that file exists
 - `profileCaption` — short caption under the header photo

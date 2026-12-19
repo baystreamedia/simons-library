@@ -57,6 +57,12 @@
           <button type="button" class="chip" data-filter="tv">TV</button>
           <button type="button" class="chip" data-filter="Prime Video">Prime Video</button>
           <button type="button" class="chip" data-filter="Fandango at Home">Fandango at Home</button>
+          <button type="button" class="chip chip-must" id="must-watch-filter" aria-pressed="false">Must-Watch</button>
+        </div>
+        <div class="sorts" role="group" aria-label="Sort titles">
+          <button type="button" class="chip sort-chip is-active" data-sort="title">Sort by Title (A–Z)</button>
+          <button type="button" class="chip sort-chip" data-sort="rt">Rotten Tomatoes (high→low)</button>
+          <button type="button" class="chip sort-chip" data-sort="audience">Audience score (high→low)</button>
         </div>
         <p class="result-count" id="result-count" aria-live="polite"></p>
       </section>

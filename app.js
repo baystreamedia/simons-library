@@ -7,6 +7,9 @@ const state = {
   data: null,
   query: "",
   filter: "all",
+  mustWatchOnly: false,
+  sort: "title",
+  rtAsc: false,
 };
 
 function imdbUrl(item) {
@@ -41,11 +44,33 @@ function searchableText(item) {
 }
 
 function matchesFilter(item) {
+  if (state.mustWatchOnly && !item.mustWatch) return false;
   if (state.filter === "all") return true;
   if (state.filter === "movie" || state.filter === "tv") {
     return item.kind === state.filter;
   }
   return (item.services || []).some((service) => service.name === state.filter);
+}
+
+function scoreNumber(value) {
+  return typeof value === "number" && Number.isFinite(value) ? value : null;
+}
+
+function compareTitles(a, b) {
+  if (state.sort === "title") {
+    return a.title.localeCompare(b.title);
+  }
+
+  const key = state.sort === "audience" ? "audienceScore" : "tomatometer";
+  const aScore = scoreNumber(a[key]);
+  const bScore = scoreNumber(b[key]);
+  if (aScore === null && bScore === null) return a.title.localeCompare(b.title);
+  if (aScore === null) return 1;
+  if (bScore === null) return -1;
+
+  const direction = state.sort === "rt" && state.rtAsc ? 1 : -1;
+  if (aScore !== bScore) return (aScore - bScore) * direction;
+  return a.title.localeCompare(b.title);
 }
 
 function visibleTitles() {
@@ -57,9 +82,53 @@ function visibleTitles() {
   });
 }
 
+function rtUrl(item) {
+  if (item.rtUrl && /^https:\/\/www\.rottentomatoes\.com\//.test(item.rtUrl)) {
+    return item.rtUrl;
+  }
+  return "";
+}
+
+function scoreLabel(value) {
+  const score = scoreNumber(value);
+  return score === null ? "n/a" : `${score}%`;
+}
+
+function renderScoreBadge(item, kind) {
+  const isCritics = kind === "critics";
+  const value = isCritics ? item.tomatometer : item.audienceScore;
+  const missing = scoreNumber(value) === null;
+  const label = isCritics ? `RT ${scoreLabel(value)}` : `Audience ${scoreLabel(value)}`;
+  const href = rtUrl(item);
+  const badge = document.createElement(href ? "a" : "span");
+  badge.className = `badge ${isCritics ? "badge-rt" : "badge-audience"}${missing ? " is-missing" : ""}`;
+  badge.textContent = label;
+  if (href) {
+    badge.href = href;
+    badge.target = "_blank";
+    badge.rel = "noopener noreferrer";
+    badge.setAttribute(
+      "aria-label",
+      `${item.title} on Rotten Tomatoes: ${label}`
+    );
+  }
+  return badge;
+}
+
 function renderCard(item) {
   const li = document.createElement("li");
   li.className = "title-card";
+
+  if (item.mustWatch) {
+    const flag = document.createElement("p");
+    flag.className = "must-watch-flag";
+    const icon = document.createElement("span");
+    icon.className = "must-watch-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = "!";
+    flag.append(icon, "Must-Watch");
+    li.appendChild(flag);
+  }
 
   const link = document.createElement("a");
   link.href = imdbUrl(item);
@@ -106,6 +175,9 @@ function renderCard(item) {
     badges.appendChild(edition);
   }
 
+  badges.appendChild(renderScoreBadge(item, "critics"));
+  badges.appendChild(renderScoreBadge(item, "audience"));
+
   li.appendChild(badges);
 
   const imdb = document.createElement("a");
@@ -127,10 +199,10 @@ function renderLists() {
   const emptyState = document.getElementById("empty-state");
   const movies = visibleTitles()
     .filter((item) => item.kind === "movie")
-    .sort((a, b) => a.title.localeCompare(b.title));
+    .sort(compareTitles);
   const shows = visibleTitles()
     .filter((item) => item.kind === "tv")
-    .sort((a, b) => a.title.localeCompare(b.title));
+    .sort(compareTitles);
 
   moviesList.replaceChildren(...movies.map(renderCard));
   tvList.replaceChildren(...shows.map(renderCard));
@@ -361,12 +433,40 @@ function bindControls() {
     renderLists();
   });
 
-  document.querySelectorAll(".chip").forEach((chip) => {
+  document.querySelectorAll(".chip[data-filter]").forEach((chip) => {
     chip.addEventListener("click", () => {
       state.filter = chip.dataset.filter;
-      document.querySelectorAll(".chip").forEach((other) => {
+      document.querySelectorAll(".chip[data-filter]").forEach((other) => {
         other.classList.toggle("is-active", other === chip);
       });
+      renderLists();
+    });
+  });
+
+  const mustWatchChip = document.getElementById("must-watch-filter");
+  mustWatchChip.addEventListener("click", () => {
+    state.mustWatchOnly = !state.mustWatchOnly;
+    mustWatchChip.classList.toggle("is-active", state.mustWatchOnly);
+    mustWatchChip.setAttribute("aria-pressed", state.mustWatchOnly ? "true" : "false");
+    renderLists();
+  });
+
+  document.querySelectorAll(".sort-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const next = chip.dataset.sort;
+      if (next === "rt" && state.sort === "rt") {
+        state.rtAsc = !state.rtAsc;
+      } else {
+        state.sort = next;
+        if (next === "rt") state.rtAsc = false;
+      }
+      document.querySelectorAll(".sort-chip").forEach((other) => {
+        other.classList.toggle("is-active", other.dataset.sort === state.sort);
+      });
+      const rtChip = document.querySelector('.sort-chip[data-sort="rt"]');
+      rtChip.textContent = state.sort === "rt" && state.rtAsc
+        ? "Rotten Tomatoes (low→high)"
+        : "Rotten Tomatoes (high→low)";
       renderLists();
     });
   });
