@@ -1,0 +1,448 @@
+{
+  "siteTitle": "Simon's Library",
+  "ownerName": "Simon",
+  "tagline": "Movies and TV shows I own, with a standing invitation for what to watch next.",
+  "profilePhoto": "avatar.jpg",
+  "profileCaption": "Simon, circa 2012",
+  "interests": [
+    "Australian original content",
+    "Australian underground crime series",
+    "Australian classic films and TV shows",
+    "True crime"
+  ],
+  "comments": {
+    "githubOwner": "baystreamedia",
+    "githubRepo": "simons-library",
+    "githubRepoReady": true,
+    "giscus": {
+      "enabled": false,
+      "repo": "baystreamedia/simons-library",
+      "repoId": "",
+      "category": "Suggestions",
+      "categoryId": ""
+    },
+    "utterances": {
+      "enabled": false,
+      "repo": "baystreamedia/simons-library",
+      "issueTerm": "What should I watch next?"
+    }
+  },
+  "titles": [
+    {
+      "title": "True Romance",
+      "year": 1993,
+      "kind": "movie",
+      "imdbId": "tt0108399",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "kind": "movie",
+      "imdbId": "tt0031679",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "The Castle",
+      "year": 1997,
+      "kind": "movie",
+      "imdbId": "tt0118826",
+      "note": "Australian",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Caddyshack",
+      "year": 1980,
+      "kind": "movie",
+      "imdbId": "tt0080487",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Thirteen Days",
+      "year": 2000,
+      "kind": "movie",
+      "imdbId": "tt0146309",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Austin Powers: International Man of Mystery",
+      "year": 1997,
+      "kind": "movie",
+      "imdbId": "tt0118655",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Austin Powers: The Spy Who Shagged Me",
+      "year": 1999,
+      "kind": "movie",
+      "imdbId": "tt0145660",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Executive Decision",
+      "year": 1996,
+      "kind": "movie",
+      "imdbId": "tt0116253",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "The Count of Monte Cristo",
+      "year": 2002,
+      "kind": "movie",
+      "imdbId": "tt0245844",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Moneyball",
+      "year": 2011,
+      "kind": "movie",
+      "imdbId": "tt1210166",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Get Him to the Greek",
+      "year": 2010,
+      "kind": "movie",
+      "imdbId": "tt1226229",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "South Park: Joining the Panderverse",
+      "year": 2023,
+      "kind": "movie",
+      "imdbId": "tt29474455",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Broken Arrow",
+      "year": 1996,
+      "kind": "movie",
+      "imdbId": "tt0115759",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "No Country for Old Men",
+      "year": 2007,
+      "kind": "movie",
+      "imdbId": "tt0477348",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "The Squeeze",
+      "year": 1987,
+      "kind": "movie",
+      "imdbId": "tt0094021",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Barbie",
+      "year": 2023,
+      "kind": "movie",
+      "imdbId": "tt1517268",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Die Hard 2",
+      "year": 1990,
+      "kind": "movie",
+      "imdbId": "tt0099423",
+      "edition": "4K",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Renegades",
+      "year": 1989,
+      "kind": "movie",
+      "imdbId": "tt0098188",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Bad Santa 2",
+      "year": 2016,
+      "kind": "movie",
+      "imdbId": "tt1798603",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Three Kings",
+      "year": 1999,
+      "kind": "movie",
+      "imdbId": "tt0120188",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Snowpiercer",
+      "year": 2013,
+      "kind": "movie",
+      "imdbId": "tt1706620",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Step Brothers",
+      "year": 2008,
+      "kind": "movie",
+      "imdbId": "tt0838283",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "Fear and Loathing in Las Vegas",
+      "year": 1998,
+      "kind": "movie",
+      "imdbId": "tt0120669",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Blow",
+      "year": 2001,
+      "kind": "movie",
+      "imdbId": "tt0221027",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Martian",
+      "year": 2015,
+      "kind": "movie",
+      "imdbId": "tt3659388",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Devil's Double",
+      "year": 2011,
+      "kind": "movie",
+      "imdbId": "tt1270262",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "King of the Ants",
+      "year": 2003,
+      "kind": "movie",
+      "imdbId": "tt0328031",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "A Good Day to Die Hard",
+      "year": 2013,
+      "kind": "movie",
+      "imdbId": "tt1606378",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Under Siege",
+      "year": 1992,
+      "kind": "movie",
+      "imdbId": "tt0105690",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Behind Enemy Lines",
+      "year": 2001,
+      "kind": "movie",
+      "imdbId": "tt0159273",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Big Trouble in Little China",
+      "year": 1986,
+      "kind": "movie",
+      "imdbId": "tt0090728",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Lethal Weapon",
+      "year": 1987,
+      "kind": "movie",
+      "imdbId": "tt0093409",
+      "edition": "Director's Cut",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Never Been Kissed",
+      "year": 1999,
+      "kind": "movie",
+      "imdbId": "tt0151738",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Perfect Storm",
+      "year": 2000,
+      "kind": "movie",
+      "imdbId": "tt0177971",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Producers",
+      "year": 2005,
+      "kind": "movie",
+      "imdbId": "tt0395251",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Psycho",
+      "year": 1998,
+      "kind": "movie",
+      "imdbId": "tt0155975",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Siege",
+      "year": 1998,
+      "kind": "movie",
+      "imdbId": "tt0133952",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Valentine's Day",
+      "year": 2010,
+      "kind": "movie",
+      "imdbId": "tt0817230",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Wrong Turn 2: Dead End",
+      "year": 2007,
+      "kind": "movie",
+      "imdbId": "tt0804555",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Person of Interest",
+      "year": 2011,
+      "kind": "tv",
+      "imdbId": "tt1839578",
+      "services": [
+        { "name": "Prime Video", "seasons": "Seasons 4 & 5" },
+        { "name": "Fandango at Home" }
+      ]
+    },
+    {
+      "title": "The Wire",
+      "year": 2002,
+      "kind": "tv",
+      "imdbId": "tt0306414",
+      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+    },
+    {
+      "title": "Saturday Night Live",
+      "year": 1975,
+      "kind": "tv",
+      "imdbId": "tt0072562",
+      "services": [{ "name": "Prime Video", "seasons": "Season 46" }]
+    },
+    {
+      "title": "MacGyver",
+      "year": 1985,
+      "kind": "tv",
+      "imdbId": "tt0088559",
+      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+    },
+    {
+      "title": "The Royals",
+      "year": 2015,
+      "kind": "tv",
+      "imdbId": "tt3597912",
+      "services": [{ "name": "Prime Video", "seasons": "Season 2" }]
+    },
+    {
+      "title": "MARS",
+      "year": 2016,
+      "kind": "tv",
+      "imdbId": "tt4939064",
+      "note": "National Geographic",
+      "services": [{ "name": "Prime Video" }]
+    },
+    {
+      "title": "The Last Ship",
+      "year": 2014,
+      "kind": "tv",
+      "imdbId": "tt2402207",
+      "services": [
+        { "name": "Prime Video", "seasons": "Season 2" },
+        { "name": "Fandango at Home" }
+      ]
+    },
+    {
+      "title": "Under the Dome",
+      "year": 2013,
+      "kind": "tv",
+      "imdbId": "tt1553656",
+      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+    },
+    {
+      "title": "Hostages",
+      "year": 2013,
+      "kind": "tv",
+      "imdbId": "tt2647258",
+      "services": [{ "name": "Prime Video", "seasons": "Season 1" }]
+    },
+    {
+      "title": "Breaking Bad",
+      "year": 2008,
+      "kind": "tv",
+      "imdbId": "tt0903747",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Shield",
+      "year": 2002,
+      "kind": "tv",
+      "imdbId": "tt0286486",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "White Collar",
+      "year": 2009,
+      "kind": "tv",
+      "imdbId": "tt1358522",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "The Following",
+      "year": 2013,
+      "kind": "tv",
+      "imdbId": "tt2071645",
+      "services": [{ "name": "Fandango at Home" }]
+    },
+    {
+      "title": "Better Call Saul",
+      "year": 2015,
+      "kind": "tv",
+      "imdbId": "tt3032476",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 1" }]
+    },
+    {
+      "title": "Weeds",
+      "year": 2005,
+      "kind": "tv",
+      "imdbId": "tt0439100",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 8" }]
+    },
+    {
+      "title": "The 100",
+      "year": 2014,
+      "kind": "tv",
+      "imdbId": "tt2661044",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 3" }]
+    },
+    {
+      "title": "The Simpsons",
+      "year": 1989,
+      "kind": "tv",
+      "imdbId": "tt0096697",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 26" }]
+    },
+    {
+      "title": "Power",
+      "year": 2014,
+      "kind": "tv",
+      "imdbId": "tt3281796",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 1" }]
+    },
+    {
+      "title": "Law & Order: SVU",
+      "year": 1999,
+      "kind": "tv",
+      "imdbId": "tt0203259",
+      "services": [{ "name": "Fandango at Home", "seasons": "Season 14" }]
+    }
+  ]
+}

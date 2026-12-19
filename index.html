@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simon's Library</title>
+    <meta
+      name="description"
+      content="Simon's Library: owned movies and TV shows, plus a place to suggest what to watch next."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@380;500;650&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#library">Skip to the library</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="avatar-slot" id="avatar-slot">
+          <img
+            id="profile-photo"
+            src="avatar.jpg"
+            alt="Simon on a sailboat, circa 2012"
+            width="280"
+            height="210"
+          />
+          <p class="avatar-caption" id="avatar-caption">Simon, circa 2012</p>
+        </div>
+        <div class="header-copy">
+          <p class="eyebrow">A personal collection</p>
+          <h1>Simon's Library</h1>
+          <p class="tagline" id="tagline">
+            Movies and TV shows I own, with a standing invitation for what to watch next.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Search and filter the library">
+        <label class="search-label" for="search">Search the shelves</label>
+        <input
+          id="search"
+          type="search"
+          placeholder="Title, year, service, or season"
+          autocomplete="off"
+        />
+        <div class="filters" role="group" aria-label="Filter by type or service">
+          <button type="button" class="chip is-active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="movie">Movies</button>
+          <button type="button" class="chip" data-filter="tv">TV</button>
+          <button type="button" class="chip" data-filter="Prime Video">Prime Video</button>
+          <button type="button" class="chip" data-filter="Fandango at Home">Fandango at Home</button>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+      </section>
+
+      <section id="library" class="library">
+        <section class="shelf" id="movies-section" aria-labelledby="movies-heading">
+          <div class="shelf-heading">
+            <h2 id="movies-heading">Movies</h2>
+            <p id="movies-count"></p>
+          </div>
+          <ul class="title-grid" id="movies-list"></ul>
+        </section>
+
+        <section class="shelf" id="tv-section" aria-labelledby="tv-heading">
+          <div class="shelf-heading">
+            <h2 id="tv-heading">TV</h2>
+            <p id="tv-count"></p>
+          </div>
+          <ul class="title-grid" id="tv-list"></ul>
+        </section>
+
+        <p class="empty-state" id="empty-state" hidden>No titles match that search.</p>
+      </section>
+
+      <section class="interests" id="interests" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">My interests</h2>
+        <p class="section-lead">
+          These are the kinds of films and shows I am especially keen to find.
+        </p>
+        <ul class="interest-list" id="interest-list"></ul>
+      </section>
+
+      <section class="suggestions" id="suggestions" aria-labelledby="suggestions-heading">
+        <h2 id="suggestions-heading">What should I watch next?</h2>
+        <p class="section-lead" id="suggestions-lead">
+          Recommend a movie or series, especially Australian original content, Australian
+          underground crime series, Australian classic films and TV shows, or true crime.
+        </p>
+        <div id="comments-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Simon's Library · titles link to IMDb</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
